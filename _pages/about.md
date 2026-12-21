@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Department of Linguistics</p>
     <p>Cornell University</p>
-    <p>yc2544 [at] cornell [dot] edu</p>
+    <p><a href="mailto:yc2544@cornell.edu">yc2544@cornell.edu</a></p>
 
 selected_papers: false
 social: false
