@@ -27,8 +27,6 @@ latest_posts:
   limit: 3
 ---
 
-### Hi there! 😎
-
 My name is <span style="color: var(--global-theme-color);">Youngdong Cho</span> (pronounced [jʌŋdoŋ dʑo]), a PhD candidate in the <a href="https://linguistics.cornell.edu/" target="_blank" rel="noopener noreferrer">Department of Linguistics</a> at <a href="https://www.cornell.edu/" target="_blank" rel="noopener noreferrer">Cornell University</a>, minoring in <a href="https://as.cornell.edu/major_minor_gradfield/cognitive-science" target="_blank" rel="noopener noreferrer">Cognitive Science</a>. I work under the supervision of <a href="https://linguistics.cornell.edu/sarah-murray" target="_blank" rel="noopener noreferrer">Sarah Murray</a>.
 
 My research lies in semantics and pragmatics and their interfaces with syntax and prosody. I am broadly interested in how language conveys more than what is literally said. A single utterance carries meaning on multiple layers: what is asserted or asked (at-issue content) and what is conveyed alongside it (not-at-issue content), such as the speaker's beliefs, expectations, and biases. My dissertation, <i>Non-canonical Questions and Speaker Bias</i>, explores such meaning through the lens of non-canonical questions in Korean and English. I have also worked on the syntax–semantics interface, on topics including argument structure and resultatives in Korean and Japanese. I am a member of the Cornell Semantics Reading Group.
