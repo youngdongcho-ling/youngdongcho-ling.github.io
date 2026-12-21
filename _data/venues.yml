@@ -1,8 +1,8 @@
 "Theoretical":
-  color: "#6a5acd"
+  color: "#ddd6fe"
   
 "Computational":
-  color: "#2e8b57"
+  color: "#c6f0d8"
   
 "Experimental":
-  color: "#d2691e"
+  color: "#fde0c5"
