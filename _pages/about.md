@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: youngdong.jpg
+  image: profile.png
   image_circular: false
   more_info: >
     <p>Department of Linguistics</p>
