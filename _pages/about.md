@@ -2,33 +2,41 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Linguist
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Department of Linguistics</p>
+    <p>Cornell University</p>
+    <p>Ithaca, NY</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+### Hi there! 😎
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My name is <span style="color: var(--global-theme-color);">Youngdong Cho</span> (pronounced [jʌŋdoŋ dʑo]), a PhD candidate in the <a href="https://linguistics.cornell.edu/" target="_blank" rel="noopener noreferrer">Department of Linguistics</a> at <a href="https://www.cornell.edu/" target="_blank" rel="noopener noreferrer">Cornell University</a>, minoring in <a href="https://as.cornell.edu/major_minor_gradfield/cognitive-science" target="_blank" rel="noopener noreferrer">Cognitive Science</a>. I work under the supervision of <a href="https://linguistics.cornell.edu/sarah-murray" target="_blank" rel="noopener noreferrer">Sarah Murray</a> and expect to complete my PhD in June 2027.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+<b>I am on the 2026–2027 academic job market.</b> My <a href="/cv/">CV</a> is available here.
+
+My research lies in semantics and pragmatics and their interfaces with syntax and prosody. I am broadly interested in how language conveys more than what is literally said. A single utterance carries meaning on multiple layers: what is asserted or asked (at-issue content) and what is conveyed alongside it (not-at-issue content), such as the speaker's beliefs, expectations, and biases. My work asks how such meaning is encoded in grammar, how typologically different languages express it through different means, and whether language models capture it as humans do.
+
+My dissertation, <i>Non-canonical Questions and Speaker Bias</i>, examines how speaker bias is encoded in questions in Korean and English, focusing on wh-polar questions, echo questions, and remind-me questions. I have also worked on the syntax–semantics interface, on topics including argument structure and resultatives in Korean and Japanese. I am a member of the Cornell Semantics Reading Group.
+
+Alongside theoretical work, I use experimental and computational methods to examine how humans and language models process such meaning. I am also a member of the <a href="https://conf.ling.cornell.edu/compling/" target="_blank" rel="noopener noreferrer">Cornell Computational Linguistics Lab</a>.
+
+Prior to coming to Cornell, I received my M.A. in English Linguistics at Seoul National University, where I worked on the syntax and semantics of fragments in English echo questions. I hold a B.A. from the same institution, with a minor in Linguistics.
