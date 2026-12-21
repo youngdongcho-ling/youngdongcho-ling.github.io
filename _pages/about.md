@@ -14,7 +14,7 @@ profile:
     <p><a href="mailto:yc2544@cornell.edu">yc2544@cornell.edu</a></p>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
