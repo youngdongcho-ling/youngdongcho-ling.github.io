@@ -7,7 +7,7 @@ nav: true
 nav_order: 4
 ---
 
-<div style="color: var(--global-theme-color); font-weight: bold; font-style: italic; margin-bottom: 0.3em;">At Cornell University</div>
+<div style="color: var(--global-theme-color); font-style: italic; margin-bottom: 0.3em;">At Cornell University</div>
 <div style="display: flex; gap: 1em;">
   <div style="min-width: 110px;">2027 Spring</div>
   <div>Facilitator, Korean Conversation Hour, Language Resource Center</div>
@@ -37,7 +37,7 @@ nav_order: 4
   <div>Teaching Assistant, LING 1101 Introduction to Linguistics</div>
 </div>
 
-<div style="color: var(--global-theme-color); font-weight: bold; font-style: italic; margin-top: 1.2em; margin-bottom: 0.3em;">At Seoul National University</div>
+<div style="color: var(--global-theme-color); font-style: italic; margin-top: 1.2em; margin-bottom: 0.3em;">At Seoul National University</div>
 <div style="display: flex; gap: 1em;">
   <div style="min-width: 110px;">2020 Fall</div>
   <div>Tutor, Tutoring Program, Center for Teaching and Learning</div>
