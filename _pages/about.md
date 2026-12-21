@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Linguist
+subtitle:
 
 profile:
   align: right
