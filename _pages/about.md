@@ -26,6 +26,13 @@ latest_posts:
   scrollable: true
   limit: 3
 ---
+<style>
+  @media (min-width: 576px) {
+    .post article .clearfix {
+      overflow: hidden;
+    }
+  }
+</style>
 
 My name is <span style="color: var(--global-theme-color);">Youngdong Cho</span> (pronounced [jʌŋdoŋ dʑo]), a PhD candidate in the <a href="https://linguistics.cornell.edu/" target="_blank" rel="noopener noreferrer">Department of Linguistics</a> at <a href="https://www.cornell.edu/" target="_blank" rel="noopener noreferrer">Cornell University</a>, minoring in <a href="https://as.cornell.edu/major_minor_gradfield/cognitive-science" target="_blank" rel="noopener noreferrer">Cognitive Science</a>. I work under the supervision of <a href="https://linguistics.cornell.edu/sarah-murray" target="_blank" rel="noopener noreferrer">Sarah Murray</a>.
 
