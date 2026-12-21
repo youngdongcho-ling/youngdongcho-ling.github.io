@@ -27,12 +27,6 @@ latest_posts:
   limit: 3
 ---
 
-<style>
-  .profile img {
-    filter: grayscale(100%);
-  }
-</style>
-
 My name is <span style="color: var(--global-theme-color);">Youngdong Cho</span> (pronounced [jʌŋdoŋ dʑo]), a PhD candidate in the <a href="https://linguistics.cornell.edu/" target="_blank" rel="noopener noreferrer">Department of Linguistics</a> at <a href="https://www.cornell.edu/" target="_blank" rel="noopener noreferrer">Cornell University</a>, minoring in <a href="https://as.cornell.edu/major_minor_gradfield/cognitive-science" target="_blank" rel="noopener noreferrer">Cognitive Science</a>. I work under the supervision of <a href="https://linguistics.cornell.edu/sarah-murray" target="_blank" rel="noopener noreferrer">Sarah Murray</a>.
 
 Questions often do more than ask. They can also reveal what the speaker expects, doubts, or already believes. My research examines this additional layer of meaning: how it is encoded in grammar and how languages differ in expressing it. I approach these issues from semantics and pragmatics and their interfaces with syntax and prosody. My dissertation, <i>Non-canonical Questions and Speaker Bias</i>, investigates them in Korean and English. I have also worked on argument structure and resultatives in Korean and Japanese.
